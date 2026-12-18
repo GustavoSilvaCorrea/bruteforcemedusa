@@ -1,11 +1,28 @@
-# Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux
-> Esse é o repositorio contendo o projeto desenvolvido no modulo "Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux"
-#
-Esse projeto foi muito interessante, trouxe conhecimentos muito importantes e me inspirou a aprender mais sobre. Acredito que a escolha do Medusa como ferramenta foi muito boa, pois é uma ferramenta fácil e bem intuiva, mostrar mais a utilização do Kali também foi muito boa. Minha opnião é que de fato esse projeto foi muito bom e não achei falhas com relação a sua didatica.
-#
-* Organização dos arquivos:
-  * pass.txt
-  * users.txt
-  * smbusers.txt
-  * enum4_output.txt
-  * senhas_spray.txt
+# Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger
+
+> Este é o repositório contendo o projeto desenvolvido no módulo **"Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger"**.
+
+---
+
+## Sobre o Projeto
+
+Acredito que este projeto foi um dos melhores do curso. Ele trouxe dois tipos de malware bastante utilizados — o **Ransomware** e o **Keylogger** — e mostrou na prática como a construção deles é simples. Isso faz com que nosso senso de segurança e alerta em relação a essas ameaças aumente consideravelmente. Não vi falhas na didática do projeto; foi excelente.
+
+---
+
+## Organização dos Arquivos
+
+```text
+.
+├── Ransomware/
+│   ├── test_files/
+│   │   ├── dados_confidencias.txt
+│   │   └── senhas.txt
+│   ├── chave.key
+│   ├── decrypt.py
+│   ├── ransomware.py
+│   └── README.txt
+└── Keylogger/
+    ├── keylogger.pyw
+    ├── keylogger_email.py
+    └── log.txt
